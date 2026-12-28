@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<!-- DRAFT 3.6 — PRIVATE REVIEW ONLY.
+  Paste the complete HTML into Google Sites Embed > Embed code, or open locally.
+  The hero image URL is near the top of the style block; ABOUT_VIDEO_URL, PUBLIC_EMAIL and RESUME_PDF_URL are near the start of the script.
+  Before public use, confirm rights for user-supplied background/video, university/company screenshots, CAD and academic report assets.
+  This file embeds optimized media and intentionally excludes raw confidential project data. -->
+
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SG | Srikar Gorantla — Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>    /* Working image-based hero from Notepad 1 */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      z-index: 1;
+      color: #ffffff;
+      min-height: 460px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px 48px 56px;
+      background-image: none;
+      background-color: transparent;
+      overflow: hidden;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+    .nav-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    .hero-content {
+      max-width: 620px;
+      margin-top: 48px;
+    }
+    .hero-content h1 {
+      font-size: clamp(30px, 4.2vw, 48px);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .hero-content p {
+      margin-top: 14px;
+      font-size: 16px;
+      color: #cbd5e1;
+    }
+    .hero-actions {
+      margin-top: 26px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #ffffff;
+      color: #060d16;
+    }
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 24px 20px 40px; }
+    }
+
+
+
+
+:root{--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--project-opacity:.75;--research-opacity:.80;--project-image:url("assets/backgrounds/research-industrial-workspace.webp")}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:var(--ink);font:16px/1.65 var(--sans)}h1,h2,h3,h4,p{margin:0}button,a{font:inherit}a{color:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #64748b;outline-offset:3px} .wrap{max-width:1120px;margin:auto;padding:0 32px}.section{position:relative;padding:64px 0;border-bottom:1px solid var(--line);isolation:isolate;overflow:hidden}.label{font-size:12px;letter-spacing:.115em;text-transform:uppercase;font-weight:650;color:#64748b;margin-bottom:8px}.heading{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.025em;font-weight:750}.lead{margin:14px 0;color:var(--muted);max-width:760px}.intro{text-align:center;padding:52px 0}.intro .lead{margin:12px auto 0}.split{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.cards{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{display:flex;flex-direction:column;align-items:flex-start;background:rgba(255,255,255,.97);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 3px 10px rgba(15,23,42,.025);min-width:0;transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-2px);box-shadow:0 12px 20px -15px rgba(15,23,42,.22)}.card h3{font-size:19px;line-height:1.35;margin:10px 0 7px;letter-spacing:-.015em}.card p{font-size:14px;color:var(--muted)}.tag{display:inline-block;background:#f0f4f8;color:#334155;border-radius:5px;padding:5px 9px;font-weight:550;font-size:12px;line-height:1.35}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.tools{margin:14px 0;color:#64748b!important;font-size:12px!important}.more{display:inline-block;margin-top:auto;padding:10px 0 0;border:0;background:transparent;color:var(--ink);font-weight:650;font-size:14px;text-align:left}.more:hover{text-decoration:underline}.stat{padding:19px;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:12px}.stat strong{display:block;font-size:23px;letter-spacing:-.02em;line-height:1.2}.stat span{display:block;font-size:13px;color:var(--muted);margin-top:6px}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}.filters{display:flex;flex-wrap:wrap;gap:7px}.filter{border:1px solid var(--line);border-radius:8px;padding:7px 11px;background:white;font-size:12px;color:#334155}.filter[aria-pressed="true"]{background:#0f172a;color:white;border-color:#0f172a}.bg-projects::before,.bg-research::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}.bg-projects::before{background-image:linear-gradient(0deg,white 0%,transparent 12%,transparent 88%,white 100%),linear-gradient(rgba(255,255,255,var(--project-opacity)),rgba(255,255,255,var(--project-opacity))),var(--project-image);background-size:cover;background-position:center;filter:grayscale(.65)}.bg-research::before{background-image:linear-gradient(0deg,white 0%,transparent 15%,transparent 85%,white 100%),linear-gradient(rgba(255,255,255,var(--research-opacity)),rgba(255,255,255,var(--research-opacity))),repeating-linear-gradient(30deg,transparent 0 29px,#94a3b8 30px 31px,transparent 32px 60px),repeating-linear-gradient(150deg,transparent 0 29px,#94a3b8 30px 31px,transparent 32px 60px),repeating-linear-gradient(90deg,transparent 0 34px,#94a3b8 35px 36px,transparent 37px 70px);background-color:#f8fafc}
+.academic-cover{width:100%;height:220px;object-fit:contain;background:#f8fafc;border-radius:9px;margin-bottom:14px}.academic .card{padding:18px}.academic .card h3{font-size:21px}.academic .caption{font-size:12px;color:#64748b}.research-grid{margin-top:28px}.research-grid>.card:last-child{grid-column:1/-1}.workflow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:20px;list-style:none;padding:0}.workflow li{background:#fff;border:1px solid var(--line);border-radius:10px;text-align:center;font-size:12px;padding:14px 10px;line-height:1.4;display:flex;align-items:center;justify-content:center}.contact-links{display:grid;gap:10px;margin-top:24px}.contact-link{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;font-weight:600;font-size:14px}.contact-link:hover{background:#f8fafc}.contact-link.disabled{color:#64748b;cursor:default}.cv{padding:24px;border:1px solid var(--line);border-radius:12px}.cv h3{font-size:22px}.cv h4{margin:18px 0 6px;font-size:14px}.cv ul{color:var(--muted);font-size:14px;margin:0;padding-left:18px}.cv .lead{font-size:14px}.footer{background:#0b121b;color:white;text-align:center;padding:30px 20px}.footer p{font-size:13px;color:#b6c2cf}.dialog{border:0;border-radius:16px;width:min(680px,calc(100% - 26px));max-height:85vh;padding:24px;box-shadow:0 24px 80px #0f172a55;color:var(--ink);overflow:auto}.dialog::backdrop{background:#0f172a88}.dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}.close{border:0;background:#f1f5f9;border-radius:8px;width:34px;height:34px;flex:none}.dialog h2{font-size:24px;line-height:1.25;margin:10px 0}.dialog h3{font-size:15px;margin:20px 0 6px}.dialog p,.dialog li{font-size:14px;color:var(--muted)}.dialog ul{padding-left:20px}.dialog dl{display:grid;grid-template-columns:1fr 1.5fr;font-size:14px;gap:8px;margin:12px 0}.dialog dt{font-weight:600}.dialog dd{margin:0;color:var(--muted)}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.gallery figure{margin:0}.gallery img{width:100%;height:180px;object-fit:contain;background:#f8fafc;border:1px solid var(--line);border-radius:8px}.gallery figcaption{font-size:12px;color:#64748b;line-height:1.4}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.workflow{grid-template-columns:repeat(3,minmax(0,1fr))}.split{gap:25px}.section{padding:50px 0}}
+@media(max-width:640px){.wrap{padding:0 20px}.split,.grid,.cards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.research-grid>.card:last-child{grid-column:auto}.workflow{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:1fr}.section{padding:40px 0}.hero .nav{gap:15px}.nav-links{gap:7px}.nav-links span{display:none}.nav-links a{font-size:12px}.hero-content{margin-top:30px}.academic-cover{height:200px}}
+@media print{.hero,.intro,#about,#projects,#academic,#research,.footer,.contact-links,.no-print{display:none!important}#contact{border:0;padding:0}.split{display:block}.cv{border:0;box-shadow:none}.section{break-inside:avoid}}
+
+/* Draft 3 — preserve Draft 2 typography and base layout. */
+:root{--ink:#0f172a;--muted:#475569;--line:#dbe2ea;--surface:#fff;--navy:#060d16;--accent:#1d4ed8;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:var(--sans);--mono:var(--sans);--radius:7px}
+html{scroll-padding-top:82px}
+body{font:16px/1.62 var(--sans);background:#fff}
+.site-header{position:sticky;top:0;z-index:40;background:rgba(248,249,251,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header .nav{max-width:1120px;padding:12px 32px;margin-inline:auto;min-height:68px;gap:20px}
+.site-header .brand{color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}
+.site-header .brand-badge{background:var(--navy);color:#fff;border:0;border-radius:var(--radius);width:34px;height:34px;font:500 12px var(--mono);letter-spacing:.04em}
+.site-header .nav-links{gap:16px;font-size:13px;flex:1;justify-content:flex-end;color:var(--muted)}
+.site-header .nav-links a{color:var(--muted);font-weight:500;text-decoration:none}
+.site-header .nav-links a:hover,.site-header .nav-links a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.hero{min-height:460px;padding:64px max(32px,calc((100% - 1056px)/2));justify-content:center}
+.hero-content{max-width:670px;margin:0}
+.hero-content h1{font-family:var(--serif);font-size:clamp(38px,4.6vw,62px);line-height:1.05;font-weight:600;letter-spacing:-.025em}
+.hero-content p{font-size:17px;margin-top:18px}
+.hero-actions{margin-top:28px}.btn{border-radius:var(--radius);font-size:14px;font-weight:600}
+.heading{font-family:var(--serif);font-size:clamp(29px,3.3vw,41px);line-height:1.12;font-weight:600;letter-spacing:-.016em}
+.label{font:500 11px/1.45 var(--mono);letter-spacing:.085em;color:#64748b;margin-bottom:12px}
+.section{padding:72px 0}
+.intro{padding:48px 0}
+.intro .heading{font-size:clamp(26px,3vw,34px)}
+.card,.stat,.cv,.contact-link,.workflow li{border-radius:var(--radius);box-shadow:none}
+.card{padding:25px;border-color:var(--line)}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -18px rgba(15,23,42,.24);border-color:#aebccc}
+.card h3{font:600 20px/1.28 var(--sans);letter-spacing:-.02em;margin-top:12px}
+.card p{font-size:15px}
+.card>.tag{font-family:var(--mono);font-size:10px;line-height:1.45;text-transform:uppercase;letter-spacing:.035em;background:#f1f4f8;color:#475569;max-width:100%;overflow-wrap:anywhere}
+.tag{border-radius:4px;font-weight:500}
+.stat strong{font:500 clamp(16px,2vw,23px)/1.25 var(--mono);letter-spacing:-.04em}
+.stat span{font-size:13px}
+.stat{padding:20px}
+.tools{font-family:var(--mono);font-size:11px!important;line-height:1.55;overflow-wrap:anywhere}
+.filter{border-radius:5px;font-weight:500;font-size:12px}
+.filter[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.more{color:var(--accent);font-weight:600}
+.academic-cover,.gallery img{border-radius:5px}
+.academic .card h3{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.research-grid>.card:last-child{grid-column:1/-1}
+.workflow li{font:500 12px/1.5 var(--mono)}
+.workflow-title{font-family:var(--serif);font-weight:600}
+.experience{background:#f8f9fb}
+.timeline{list-style:none;display:grid;gap:14px;margin:28px 0 0;padding:0}
+.timeline-row{display:grid;grid-template-columns:minmax(155px,195px) minmax(0,1fr);gap:12px 30px;padding:22px 25px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.role-period{font:500 12px/1.5 var(--mono);color:var(--muted);margin-top:3px}
+.role-title{font:600 18px/1.35 var(--sans);margin:0 0 3px}
+.role-org{font-weight:500;color:#334155;font-size:14px;margin-bottom:8px}
+.role-desc{font-size:14px;color:var(--muted)}
+.cv h3{font:600 27px/1.2 var(--serif)}
+.cv h4{font-weight:600}
+.contact-link:not(.disabled){color:var(--accent)}
+.footer{padding:35px 20px}.footer strong{font:600 23px/1.25 var(--serif)}
+.dialog{border-radius:10px;padding:28px}
+.dialog h2{font:600 30px/1.12 var(--serif);letter-spacing:-.01em}
+.dialog h3{font-weight:600;font-size:16px}
+.dialog dl{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:0;border-top:1px solid var(--line)}
+.dialog dt,.dialog dd{padding:10px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;min-width:0}
+.dialog dt{color:#475569;font-weight:500}
+.dialog dd{font-family:var(--mono);font-size:12px;text-align:right}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1000px){.site-header .nav{gap:12px}.site-header .nav-links{gap:11px}.site-header .nav-links a{font-size:12px}}
+@media(max-width:760px){html{scroll-padding-top:111px}.site-header .nav{padding:10px 20px;gap:8px;min-height:0;align-items:flex-start;flex-direction:column}.site-header .brand-badge{width:29px;height:29px}.site-header .nav-links{width:100%;flex:none;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:6px 0 8px;gap:17px;scrollbar-width:thin}.site-header .nav-links a{white-space:nowrap}.hero{padding:56px 20px;min-height:410px}.section{padding:48px 0}.timeline-row{grid-template-columns:1fr;gap:5px;padding:20px}.role-period{margin:0}}
+@media(max-width:640px){.heading{font-size:30px}.hero-content h1{font-size:39px}.hero-content p{font-size:15px}.intro{padding:36px 0}.card{padding:21px}.dialog{padding:20px}.dialog h2{font-size:25px}.stat{padding:14px}.stat strong{font-size:17px}.dialog dl{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+@media print{.site-header,#experience{display:none!important}.cv h3{font-family:var(--sans)}html{scroll-padding-top:0}}
+
+/* Draft 3: media, white overlays, project thumbnails and end-user URL overrides. */
+
+
+
+
+.bg-projects::before{filter:grayscale(.4) blur(1px)}
+.stats .stat:last-child{grid-column:1/-1}
+.stats .stat{background:rgba(255,255,255,.94)}
+.project-visual{width:100%;height:176px;background:#f4f7fa;border:1px solid #e1e6ec;border-radius:5px;overflow:hidden;display:grid;gap:3px;margin:0 0 13px;min-width:0}
+.project-visual img{width:100%;height:100%;min-height:0;object-fit:contain;background:#fff;display:block}
+.project-visual.single img{object-fit:cover}
+.project-visual.single.contain img{object-fit:contain}
+.project-visual.motor{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.project-visual.motor img:first-child{grid-row:span 2;background:#30333e;object-fit:contain}
+.project-visual.duo{grid-template-columns:1.5fr 1fr;grid-template-rows:1fr}
+.project-visual.quad{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.project-visual .road{object-fit:cover}
+.project-credit{font-size:11px!important;color:#64748b!important;line-height:1.35;margin:-5px 0 10px}
+.project-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.academic-cover{height:245px;object-fit:contain}
+.academic-cover.photo{object-fit:cover}
+.image-credit{font-size:12px!important;line-height:1.45;color:#64748b!important;margin:0 0 11px}
+.media-note{font-size:13px;color:var(--muted);margin-top:8px}
+#projects .more{margin-top:auto}
+@media(max-width:640px){.project-visual{height:210px}.academic-cover{height:auto;aspect-ratio:1.6}.stats .stat:last-child{grid-column:1/-1}}
+
+@media print{.about-video{display:none!important}}
+
+/* Draft 3.2 — vibrant continuous video with white typography and localized contrast. */
+.about-scene{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:#0b121b;border-bottom:1px solid var(--line);
+}
+
+.about-scene .about-video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:50% 50%;z-index:-2;
+}
+.about-scene::after{
+  background:
+    linear-gradient(180deg,rgba(5,12,20,.30) 0%,rgba(5,12,20,.12) 26%,rgba(5,12,20,.17) 100%),
+    linear-gradient(90deg,
+      rgba(5,12,20,.14) 0%,
+      rgba(5,12,20,.38) 16%,
+      rgba(5,12,20,.52) 29%,
+      rgba(5,12,20,.52) 55%,
+      rgba(5,12,20,.24) 78%,
+      rgba(5,12,20,.14) 100%);
+  z-index:-1;
+}
+.about-scene>.section{
+  position:relative;z-index:1;isolation:auto;overflow:visible;
+  background:transparent;border-bottom:0;
+}
+.about-scene>.intro{padding:48px 0 44px;border-bottom:1px solid rgba(255,255,255,.18)}
+.about-scene>.about-content{padding-top:58px}
+.about-scene .heading{color:#fff;text-shadow:0 2px 9px rgba(0,0,0,.72)}
+.about-scene .lead{color:#fff;font-size:16px;line-height:1.72;font-weight:500;text-shadow:0 1px 5px rgba(0,0,0,.9)}
+.about-scene .about-copy .label{color:#fff;font-weight:600;text-shadow:0 1px 5px rgba(0,0,0,.85)}
+.about-scene .about-copy .tag{background:rgba(7,12,19,.48);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.about-scene .stat{background:rgba(255,255,255,.96);border-color:rgba(172,184,198,.7)}
+.about-scene .stat span{color:#334155}
+@media(max-width:1000px){
+ .about-scene::after{background:linear-gradient(90deg,rgba(5,12,20,.56),rgba(5,12,20,.40))}
+}
+@media(max-width:640px){
+ .about-scene>.intro{padding:36px 0}
+ .about-scene>.about-content{padding-top:36px}
+ .about-scene::after{background:rgba(5,12,20,.60)}
+ .about-scene .lead{font-size:15px;line-height:1.7}
+}
+@media print{.about-scene{display:none!important}}
+
+/* Draft 3.6 — actual image-to-video crossfade. Only mask the photograph layer.
+   The existing video extends 96px upward under the hero; text and buttons do not fade. */
+:root{--hero-crossfade:96px}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-color:#060d16;
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(6, 13, 22, 0.96) 0%,
+          rgba(6, 13, 22, 0.82) 38%,
+          rgba(6, 13, 22, 0.25) 68%,
+          rgba(6, 13, 22, 0.08) 100%
+        ),
+        /* Original hero image is now embedded locally. To use your own hosted image, replace the following entire url(...) with url("https://your-direct-image-url"). */
+        url("assets/backgrounds/hero-engineering-workbench.webp");
+      background-size: cover;
+      background-position: right center;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 calc(100% - var(--hero-crossfade)),transparent 100%);
+  mask-image:linear-gradient(180deg,#000 0%,#000 calc(100% - var(--hero-crossfade)),transparent 100%);
+}
+.hero-content{position:relative;z-index:2}
+.about-scene{overflow:visible;z-index:0}
+.about-scene::after{top:calc(-1 * var(--hero-crossfade));bottom:0}
+.about-scene .about-video{
+ top:calc(-1 * var(--hero-crossfade));bottom:auto;
+ height:calc(100% + var(--hero-crossfade));
+}
+@media(max-width:640px){:root{--hero-crossfade:64px}}
+@media print{.hero::before{display:none}}
+
+/* Draft 4: original-resolution muted video, unchanged overlay and crossfade,
+   clean project cards and photographic backgrounds with white overlays.
+   Replace either photo URL below with your own publicly hosted image if desired. */
+:root{
+ --academic-background:url("assets/backgrounds/academic-engineering-lab.jpg");
+ --experience-background:url("assets/backgrounds/professional-timeline.webp");
+ --academic-fade:.78;
+ --experience-fade:.78;
+}
+.about-scene .about-video{filter:blur(2px);image-rendering:auto}
+
+#academic,#experience{background:#fff}
+#academic::before,#experience::before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background-size:cover;background-position:center;filter:none;
+}
+#academic::before{
+ background-image:linear-gradient(rgba(255,255,255,var(--academic-fade)),rgba(255,255,255,var(--academic-fade))),var(--academic-background);
+}
+#experience::before{
+ background-image:linear-gradient(rgba(255,255,255,var(--experience-fade)),rgba(255,255,255,var(--experience-fade))),var(--experience-background);
+}
+@media print{#academic::before,#experience::before{display:none}}
+
+/* Draft 4.1: lighter project photography and smooth section boundaries. */
+:root{
+ --project-opacity:.85;
+ --academic-fade:.85;
+ --experience-fade:.80;
+ --section-photo-edge:112px;
+}
+.bg-projects::before,#academic::before,#experience::before{
+ filter:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--section-photo-edge),#000 calc(100% - var(--section-photo-edge)),transparent 100%);
+ mask-image:linear-gradient(to bottom,transparent 0,#000 var(--section-photo-edge),#000 calc(100% - var(--section-photo-edge)),transparent 100%);
+}
+.bg-projects::before{
+ background-image:linear-gradient(rgba(255,255,255,var(--project-opacity)),rgba(255,255,255,var(--project-opacity))),var(--project-image);
+}
+/* Ease the dark About Me video into the light projects section, within the
+   existing bottom padding only. The video, text and hero crossfade are unchanged. */
+.about-scene>.about-content::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:48px;
+ background:linear-gradient(to bottom,rgba(255,255,255,0),#fff);
+ pointer-events:none;z-index:0;
+}
+.about-scene>.about-content>.wrap{position:relative;z-index:1}
+@media(max-width:640px){
+ :root{--section-photo-edge:72px}
+ .about-scene>.about-content::after{height:26px}
+}
+@media print{.about-scene>.about-content::after{display:none}}
+
+/* Draft 4.2 — seamless video and section transitions, no divider strokes. */
+.about-scene,.about-scene>.intro,.about-scene>.about-content,
+#projects,#academic,#experience{border-bottom:0}
+.about-scene>.intro{border:0}
+.about-scene>.about-content::after{
+ bottom:-1px;
+ height:49px;
+ background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,#fff calc(100% - 4px),#fff 100%);
+}
+@media(max-width:640px){.about-scene>.about-content::after{height:27px}}
+/* Draft 4.3: portrait background positioning, preserve existing fade. */
+#experience::before{background-position:50% 65%}
+
+/* Grouped WPI research: one featured project, three related technical modules. */
+.featured-research{grid-column:1/-1;min-width:0;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 3px 10px rgba(15,23,42,.035)}
+.featured-research[hidden]{display:none!important}
+.featured-head{max-width:100%;margin-bottom:22px}
+.featured-label{color:#475569;margin-bottom:9px}
+.featured-head h3{font:600 clamp(25px,3vw,34px)/1.18 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.featured-supervisor{font-size:14px;color:#475569;margin:8px 0 10px;font-weight:600}
+.featured-summary{font-size:15px;color:var(--muted);max-width:850px}
+.featured-overview{margin-top:9px!important}
+.featured-modules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.featured-modules .card{padding:17px;background:#fff}
+.featured-modules h4{font:600 19px/1.3 var(--sans);letter-spacing:-.018em;margin:12px 0 7px;color:var(--ink)}
+#projects .project-org{font-size:13px;color:#475569;font-weight:600;margin:0 0 9px}
+.dialog .dialog-org{font-weight:600;color:#475569;margin:4px 0 10px}
+@media(max-width:900px){.featured-modules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.featured-research{padding:17px}.featured-modules{grid-template-columns:1fr}.featured-modules .card{padding:18px}.featured-head h3{font-size:27px}}
+
+/* Unified WPI project: one card, with the related disciplines in its details. */
+.featured-single{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:28px;align-items:center}
+.featured-single .featured-head{margin:0}
+.featured-single .featured-visual{min-width:0}
+.featured-single .project-visual{height:285px;margin:0}
+.featured-single .featured-tools{font-size:13px;color:#64748b;margin:12px 0 6px}
+@media(max-width:800px){.featured-single{grid-template-columns:1fr;gap:19px}.featured-single .project-visual{height:225px}}
+
+/* Motor research case study */
+.dialog.case-study-dialog{width:min(900px,calc(100% - 26px));padding:26px}
+.case-study-dialog .case-intro{font-size:16px;line-height:1.65}
+.case-study-dialog .case-section{padding:20px 0;border-top:1px solid var(--line)}
+.case-study-dialog .case-section h3{font:600 24px/1.25 var(--serif);margin:0 0 9px;color:var(--ink)}
+.case-study-dialog .case-section p,.case-study-dialog .case-section li{font-size:15px;line-height:1.65}
+.case-study-dialog .case-section li{margin:4px 0}
+.case-study-dialog .case-section ul{margin:10px 0}
+.case-figure{margin:16px 0 0;min-width:0}
+.case-figure .project-visual{height:250px;margin-bottom:7px}
+.case-figure figcaption{font-size:13px;color:var(--muted);line-height:1.5}
+.case-study-dialog .case-figure .project-credit{font-size:12px;color:var(--muted);line-height:1.5;margin:5px 0}
+.case-visuals{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.case-visuals .project-visual{height:210px}
+.case-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.case-metric{background:#f7f9fb;border:1px solid var(--line);border-radius:7px;padding:14px}
+.case-metric strong{display:block;font-size:24px;color:var(--ink);line-height:1.2}
+.case-metric span{display:block;font-size:13px;color:var(--muted);margin-top:5px}
+.case-study-dialog .case-note{background:#f6f8fa;border-left:3px solid #60778e;padding:10px 12px;font-size:13px;line-height:1.6}
+@media(max-width:600px){.dialog.case-study-dialog{padding:18px}.case-visuals,.case-metrics{grid-template-columns:1fr}.case-figure .project-visual{height:200px}}
+
+/* Motor project case study: crisp source plots and a larger thermal visual. */
+.case-figure .project-visual.motor {height:245px;grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.case-figure .project-visual.motor img:first-child{grid-row:auto}
+.case-figure .project-visual.motor img:nth-child(2){background:#e7e8fb}
+.wheel-characteristics-figure .project-visual {height:auto;aspect-ratio:16/9}
+.wheel-characteristics-figure .project-visual img{object-fit:contain}
+.case-reference{display:inline-block;margin-top:5px;font-size:13px;color:#315c83;text-decoration:underline}
+.case-loss-map{grid-column:1/-1}
+.case-loss-map .project-visual {height:auto;aspect-ratio:1653/810}
+.case-visuals .case-figure:not(.case-loss-map) .project-visual{height:auto;aspect-ratio:1.65}
+@media(max-width:600px){
+ .case-figure .project-visual.motor{height:auto;grid-template-columns:1fr;grid-template-rows:auto auto}
+ .case-figure .project-visual.motor img{height:auto;min-height:0;max-height:250px;object-fit:contain}
+ .case-loss-map .project-visual{height:auto;aspect-ratio:1653/810}
+}
+
+/* Source image aspect ratios, with charts displayed at full image width. */
+.wheel-characteristics-figure .project-visual {aspect-ratio:1425/846}
+.case-loss-map .project-visual {aspect-ratio:1653/810}
+.nvh-case-figure .project-visual{height:auto!important;aspect-ratio:2048/965}
+.nvh-preview img{object-fit:contain}
+@media(max-width:600px){.wheel-characteristics-figure .project-visual{height:auto;aspect-ratio:1425/846}.case-loss-map .project-visual{height:auto;aspect-ratio:1653/810}.nvh-case-figure .project-visual{height:auto!important}}
+
+.nvh-full-figure .project-visual{height:auto!important;width:100%;background:#10141c}
+.nvh-full-figure .project-visual img{object-fit:contain;filter:none}
+.nvh-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.nvh-metrics{grid-template-columns:1fr}}
+#featured-powertrain .featured-visual .project-visual.motor img:last-child{object-fit:contain;background:#fff}
+#featured-powertrain .featured-visual img,.motor-case-study #dialog-body img{filter:blur(1.5px);object-fit:contain}
+#projects .section-head .heading{font-size:clamp(32px,3.8vw,46px)}
+.project-backlink:not([hidden]){display:inline-block;font-size:13px;color:#315c83;text-decoration:underline;text-underline-offset:3px;margin:0 0 14px}
+.industry-client{padding:9px 12px;background:#f2f6fa;border-radius:5px;font-weight:600;margin:10px 0 16px}
+@media(max-width:1100px){.site-header .nav-links{gap:11px;font-size:12px}}
+
+/* Unified typography and simplified experience timeline */
+html,body,button,input,textarea,select{font-family:var(--sans)}
+#experience .heading{font-size:clamp(32px,4vw,46px)}
+#experience .timeline-row{align-items:center;padding:24px 28px}
+#experience .role-title{font-size:clamp(20px,2.1vw,25px);line-height:1.3}
+#experience .role-org{font-size:clamp(16px,1.55vw,19px);margin:4px 0 0}
+#experience .role-period{font-size:14px;letter-spacing:.025em}
+@media(max-width:760px){#experience .timeline-row{padding:20px;gap:6px}#experience .role-period{font-size:13px}}
+
+#projects .project-clients{font-size:13px;line-height:1.5;color:#475569;margin:0 0 9px;overflow-wrap:anywhere}
+#projects .project-org:has(+ .project-clients){margin-bottom:3px}
+.about-scene .stat strong{overflow-wrap:normal;letter-spacing:-.025em;line-height:1.25}
+
+.contact-links .contact-link{gap:8px 14px;flex-wrap:wrap}.contact-links .contact-link span{overflow-wrap:anywhere;max-width:100%}
+.manuscript-note{font-family:inherit!important;font-size:12px!important;line-height:1.4;color:#475569!important;margin:6px 0 12px!important;}
+
+/* About Me: video-only background. No static image or poster. */
+.about-scene{position:relative;isolation:isolate;z-index:0}
+
+
+.about-scene .about-video{z-index:1;display:block;opacity:1;visibility:visible;background:transparent;pointer-events:none}
+.about-scene::after{content:"";position:absolute;left:0;right:0;pointer-events:none;z-index:2}
+.about-scene>.section{z-index:3}
+
+
+/* Portfolio content additions: preserve existing typography and spacing. */
+.role-description{color:var(--muted);font-size:14px;margin-top:10px;line-height:1.65;max-width:760px}
+.skills-list{margin-top:24px;border-top:1px solid var(--line)}
+.skill-row{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2.4fr);gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+.skill-row h3{font:600 15px/1.5 var(--sans);color:var(--ink)}
+.skill-row p{font-size:14px;color:var(--muted);line-height:1.65}
+.case-metric strong{overflow-wrap:anywhere}
+@media(max-width:640px){.skill-row{grid-template-columns:1fr;gap:4px}.role-description{margin-top:8px}}
+/* Keep Explore dialogs in the same typeface as the main portfolio. */
+#detail-dialog, #detail-dialog * {font-family:var(--sans)!important;}
+</style></head><body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-badge">SG</span>
+        <span>SG | Srikar Gorantla</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">About Me</a>
+        <a href="#projects">Research and Industrial Experience</a>
+        <a href="#academic">Academic Projects</a>
+        
+        <a href="#experience">Career</a>
+        <a href="#skills">Technical Skills</a>
+        <a href="#contact">Contact &amp; Résumé</a>
+      </div>
+    </nav>
+  </header>
+  <header id="top" class="hero">
+ 
+
+    <div class="hero-content">
+      <h1>Innovation Beyond the Blueprint</h1>
+      <p>Engineer · Researcher · Systems Thinker</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">Research and Industrial Experience</a>
+        <a class="btn btn-secondary" href="#contact">View Résumé</a>
+      </div>
+    </div>
+  </header>
+<main>
+<div class="about-scene"><video class="about-video" id="about-video" src="assets/backgrounds/intel-chip-download.mp4" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"></video>
+<section class="section intro"><div class="wrap"><h2 class="heading">From Concept to Physical Systems</h2><p class="lead">Connecting Design, Manufacturing, and Simulation Across Industries</p></div></section>
+<section id="about" class="section about-content"><div class="wrap split">
+<div class="about-copy"><p class="label">About Me</p><h2 class="heading">An engineer driven by curiosity, analytical thinking, and hands-on problem-solving.</h2>
+<p class="lead">I am <strong>Srikar Gorantla</strong>, a Mechanical and Automotive Engineer with professional experience in mechanical design, manufacturing, and applied research. My work bridges physical systems and computational engineering through expertise in CAD, multi-physics simulations, digital twin development, and experimental data analysis.</p>
+<div class="tags"><span class="tag">Mechanical Design</span><span class="tag">Multiphysics Simulation</span><span class="tag">Vehicle Electrification</span><span class="tag">Digital Twin Development</span><span class="tag">Manufacturing &amp; DFM</span><span class="tag">Engineering Data Analysis</span><span class="tag">Hardware Integration</span><span class="tag">Testing &amp; Validation</span><span class="tag">Process Optimization</span></div></div>
+<div class="grid stats"><div class="stat"><strong>M.S.</strong><span>Automotive Engineering · Lawrence Technological University</span></div><div class="stat"><strong>100+</strong><span>Simulated operating points and performance maps in an E-Motor Digital Twin</span></div><div class="stat"><strong>8 Channels</strong><span>Vehicle Acoustic Simulation · Parameterized sound modeling and audio integration support</span></div><div class="stat"><strong>~15%</strong><span>Material scrap reduction through rapid prototyping and iterative design improvements</span></div><div class="stat"><strong>20 Molds</strong><span>Manufacturing process optimization through mold-cooling improvements and industrial descaling</span></div></div></div></section>
+</div>
+<section id="projects" class="section bg-projects"><div class="wrap"><div class="section-head"><div><h2 class="heading">Research and Industrial Experience</h2></div><div class="filters" aria-label="Filter research and industrial experience"><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="electrification" aria-pressed="false">Electrification</button><button type="button" class="filter" data-filter="simulation" aria-pressed="false">Simulation &amp; Analysis</button><button type="button" class="filter" data-filter="mechanical" aria-pressed="false">Mechanical Design</button></div></div><div class="cards" id="projects-grid"><article class="featured-research featured-single" id="featured-powertrain" data-categories="electrification simulation" data-project-card aria-labelledby="featured-powertrain-title">
+  <div class="featured-visual"><div class="project-visual motor"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/motor-cad.webp" alt="EMRAX 228 motor CAD preview"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/model-preview.webp" alt="Lightly blurred Simulink electric motor digital twin model"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/matlab-wheel-performance-analysis.webp" alt="Lightly blurred MATLAB code and wheel performance plots"></div><p class="manuscript-note">Research images intentionally blurred; manuscript in preparation.</p></div>
+  <div class="featured-head">
+    <p class="label featured-label">Worcester Polytechnic Institute · Applied Research</p>
+    <h3 id="featured-powertrain-title">Axial-Flux Permanent Magnet Synchronous Motor Digital Twin</h3>
+    <p class="featured-supervisor">Research under Dr. Ghasemi</p>
+    <p class="featured-summary">Developed a multiphysics electric motor digital twin integrating four dynamic modeling domains. Automated simulations across 100+ operating points to generate efficiency and torque–power–speed maps for electric powertrain assessment.</p>
+    <p class="featured-tools">MATLAB · Simulink · Simscape · FOC · Heat Transfer · Vehicle Dynamics</p>
+    <button type="button" class="more featured-overview" id="powertrain-overview">Explore</button>
+  </div>
+  <template id="thermal-visual"><div class="project-visual single contain"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/total-motor-loss.webp" alt="Simulation plots of total motor loss versus output torque and motor speed"></div></template>
+  <template id="loss-components-visual"><div class="project-visual single contain"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/motor-loss-components.webp" alt="Simulated motor loss distribution with original numerical values"></div></template>
+  <template id="vehicle-visual"><div class="project-visual single"><img loading="lazy" decoding="async" src="assets/motor-digital-twin/conceptual-four-motor-utv.webp" alt="Conceptual four-motor electric recreational off-road vehicle digital twin render"></div></template>
+</article><article class="card" data-categories="simulation" data-project-card><div class="project-visual single contain nvh-preview"><img loading="lazy" decoding="async" src="assets/nvh-research/nvh-simulation.webp" alt="Lightly blurred original vehicle sound and virtual driving simulation interface"></div><p class="manuscript-note">Research image intentionally blurred; manuscript in preparation.</p><span class="tag">NVH · Virtual Simulation</span><h3>Sound System Modeling, Simulation and Integration in the ASL DE Ecosystem Simulator</h3><p class="project-org">Worcester Polytechnic Institute · Research under Dr. Bianchi and Dr. Smith</p><p>Delivered project-phase milestones for a vehicle acoustic simulation model by supporting the integration of an 8-channel audio system using VI-grade NVHSim, SimSound, and LiveAMP to reproduce powertrain acoustics and transient vehicle behavior, contributing to the development of an immersive sound environment.</p><p class="tools">VI-grade · NVHSim · SimSound · LiveAMP · Unreal Engine · NVH &amp; Acoustics</p><button class="more" data-project="nvh">Explore</button></article><article class="card" data-categories="mechanical" data-project-card><div class="project-visual quad"><img loading="lazy" decoding="async" src="assets/vir-innovations/cad-mounting-component.webp" alt="CAD mechanical mounting component preview"><img loading="lazy" decoding="async" src="assets/vir-innovations/cad-component-mount.webp" alt="CAD component mount preview"><img loading="lazy" decoding="async" src="assets/vir-innovations/cad-electronics-enclosure.webp" alt="CAD electronics enclosure preview with marking removed"><img loading="lazy" decoding="async" src="assets/vir-innovations/cad-mechanical-housing.webp" alt="CAD mechanical housing preview"></div><span class="tag">Mechanical Design · Product Development</span><h3>Electromechanical Component Design</h3><p class="project-org">Vir Innovations</p><p class="project-clients"><strong>Clients:</strong> Titan (Tata Group), Tata Steel, PH Labs &amp; Public-sector partnered project</p><p>Delivered 15+ mechanical designs for electromechanical hardware across unmanned ground vehicle platforms, smartwatch development, and urban farming systems, while simultaneously supporting the development and integration of four physical prototypes.</p><p class="tools">SolidWorks · Autodesk Fusion 360 · CAD · GD&amp;T · DFM/DFA · Mechatronics · Additive Manufacturing · Rapid Prototyping</p><button class="more" data-project="design">Explore</button></article><article class="card" data-categories="mechanical" data-project-card><div class="project-visual single contain"><img loading="lazy" decoding="async" src="assets/ti-automotive/injection-molding-operations.webp" alt="User-supplied collage of injection molding production equipment and robotics"></div><span class="tag">Mechanical Design · Manufacturing</span><h3>Injection Molding Process Optimization</h3><p class="project-org">TI Automotive</p><p class="project-clients"><strong>Clients:</strong> Ford, Cadillac, GM &amp; Toyota</p><p>Supported process optimization across six injection molding technologies, improving cooling performance across 20 injection molds. Contributed to defect investigations, production efficiency, facility layout evaluations, and Lean manufacturing initiatives within an 18-press manufacturing facility.</p><p class="tools">Injection Molding · Industrial Descaling · Thermal Troubleshooting · Facility Layout Analysis · Lean Manufacturing · 5S · 8D · IATF 16949</p><button class="more" data-project="molding">Explore</button></article></div></div></section>
+<section id="academic" class="section academic"><div class="wrap"><p class="label">Academic Projects</p><h2 class="heading">Applying Engineering Fundamentals to Real-World Challenges</h2><div class="grid" style="margin-top:28px"><article class="card"><img id="racing-cover" class="academic-cover" loading="lazy" src="assets/academic-projects/autonomous-racing-project-collage.webp" alt="Original testing, control logic, wiring and track-layout collage from the academic report"><span class="tag">MASTER’S PROJECT · 2023</span><h3>Development of a Small-Scale Autonomous Racing Vehicle</h3><p class="caption">Lawrence Technological University</p><p>Converted a 1:10-scale remote-controlled vehicle into an Arduino-based autonomous platform through reverse engineering, electrical signal characterization, sensor integration, mechanical design and hardware integration. Implemented MATLAB-based control algorithms to evaluate acceleration, braking, and steering through iterative experimental testing.</p><p class="tools">MATLAB · Arduino · PWM · CAD · 3D Printing · Vehicle Dynamics · Hardware Integration · Experimental Testing</p><button class="more" data-academic="racing">Explore</button></article><article class="card"><img id="agriculture-cover" class="academic-cover photo" loading="lazy" src="assets/academic-projects/smart-agriculture-greenhouse.webp" alt="Reference photo of a greenhouse irrigation system, not the student prototype"><p class="image-credit">Illustrative image</p><span class="tag">BACHELOR’S PROJECT · 2020–2021</span><h3>Smart Agriculture Monitoring Using IoT Technologies</h3><p class="caption">Malla Reddy College of Engineering &amp; Technology</p><p>Developed an IoT-based agricultural monitoring system integrating three environmental sensors, Raspberry Pi, and Firebase-based cloud monitoring to support data-driven agricultural practices and sustainable irrigation.</p><p class="tools">Raspberry Pi · Google Firebase · IoT · Environmental Sensors · Cloud Data Management · Automation</p><button class="more" data-academic="agriculture">Explore</button></article></div></div></section>
+
+<section id="experience" class="section experience"><div class="wrap">
+  
+  <h2 class="heading">Professional Timeline</h2>
+  <ol class="timeline">
+    <li class="timeline-row"><div class="role-period">SEP 2025 – DEC 2026</div><div>
+      <h3 class="role-title">Research Engineer</h3>
+      <p class="role-org">Worcester Polytechnic Institute (AVMI) · Massachusetts, USA</p>
+      <p class="role-description">Conducted applied engineering research in vehicle electrification, multiphysics simulation, digital twin development, vehicle dynamics, and acoustic simulation.</p>
+      
+    </div></li>
+    <li class="timeline-row"><div class="role-period">APR 2025 – JUL 2025</div><div>
+      <h3 class="role-title">Process Engineer</h3>
+      <p class="role-org">TI Automotive · Ohio, USA</p>
+      <p class="role-description">Supported manufacturing process optimization, tooling thermal performance, production quality, and continuous improvement initiatives.</p>
+      
+    </div></li>
+    <li class="timeline-row"><div class="role-period">OCT 2021 – JUL 2022</div><div>
+      <h3 class="role-title">Mechanical Design Engineer</h3>
+      <p class="role-org">Vir Innovations · Hyderabad, India</p>
+      <p class="role-description">Developed mechanical hardware, electromechanical assemblies, and manufacturable design solutions through CAD, rapid prototyping, and hardware integration.</p>
+      
+    </div></li>
+  </ol>
+</div></section>
+<section id="skills" class="section"><div class="wrap"><h2 class="heading">Technical Skills</h2><div class="skills-list"><div class="skill-row"><h3>Mechanical Design &amp; Hardware</h3><p>SolidWorks, Autodesk Fusion 360, AutoCAD, GD&amp;T, Mechanical Packaging, DFM/DFA, Additive Manufacturing</p></div><div class="skill-row"><h3>Modeling &amp; Simulation</h3><p>MATLAB, Simulink, Simscape, Multiphysics Simulation, Digital Twins, Motor Control, Thermal Modeling</p></div><div class="skill-row"><h3>Testing &amp; Integration</h3><p>Hardware Integration, Experimental Data Analysis, Troubleshooting, Signal Characterization, Prototyping</p></div><div class="skill-row"><h3>NVH &amp; Virtual Simulation</h3><p>VI-grade NVHSim, SimSound, LiveAMP, Unreal Engine</p></div><div class="skill-row"><h3>Manufacturing &amp; Quality</h3><p>Injection Molding, Process Optimization, Lean Manufacturing, 5S, IATF 16949</p></div><div class="skill-row"><h3>Programming &amp; Technical Tools</h3><p>Python, PLC Programming, Swift (Xcode), SAP ERP</p></div><div class="skill-row"><h3>Foundational Quality Knowledge</h3><p>PFMEA, SPC, Control Plans, PPAP, DMAIC, VSM</p></div></div></div></section>
+<section id="contact" class="section"><div class="wrap split"><div><p class="label">Contact &amp; Résumé</p><h2 class="heading">Let&#x27;s Connect and Engineer Something Meaningful.</h2>
+<p class="lead">I'm open to engineering opportunities, research collaborations and meaningful technical conversations.</p>
+<div class="contact-links"><a class="contact-link" href="https://www.linkedin.com/in/srikargorantla/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Connect ↗</span></a><a id="email-link" class="contact-link" href="mailto:srikar.gorantla@gmail.com">Email <span>srikar.gorantla@gmail.com</span></a><a id="resume-link" class="contact-link" href="resume.pdf" target="_blank" rel="noopener noreferrer">Professional résumé <span>View / Download PDF</span></a></div></div>
+<div id="resume-preview" class="cv"><h3>Sai Srikar Gorantla</h3><p class="lead">Mechanical &amp; Automotive Engineer | Research Engineer</p><h4>Professional Experience</h4><ul><li>Research Engineer — Worcester Polytechnic Institute</li><li>Process Engineer — TI Automotive</li><li>Mechanical Design Engineer — Vir Innovations</li></ul><h4>Education</h4><ul><li>M.S. Automotive Engineering — Lawrence Technological University</li><li>B.Tech. Mechanical Engineering — Malla Reddy College of Engineering &amp; Technology</li></ul><h4>Core Competencies</h4><div class="tags"><span class="tag">Mechanical Design</span><span class="tag">Digital Twins</span><span class="tag">Multiphysics Simulation</span><span class="tag">Vehicle Dynamics</span><span class="tag">Manufacturing</span><span class="tag">NVH</span><span class="tag">Electrification</span><span class="tag">Hardware Integration</span><span class="tag">Testing &amp; Validation</span><span class="tag">Process Optimization</span></div></div></div></section>
+<section class="section" style="padding:22px 0"><div class="wrap"><details><summary class="label" style="cursor:pointer">Image credit</summary><p class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Electrical_Engineering_Lab_Station_(3955361228).jpg">Lab background</a> · JohnRH4 · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · Cropped, faded, resized</p></details></div></section></main><footer class="footer"><strong>SG | Srikar Gorantla</strong><p>Engineer · Researcher · Systems Thinker</p><p style="margin-top:12px">© 2026 Srikar Gorantla</p></footer>
+<dialog class="dialog" id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><span class="tag" id="dialog-badge"></span><h2 id="dialog-title"></h2></div><button class="close" id="dialog-close" aria-label="Close project details">×</button></div><a id="project-backlink" class="project-backlink" href="#projects" hidden>← Back to Research and Industrial Experience</a><div id="dialog-body"></div></dialog>
+<script>
+/* Update these only after confirming what can be publicly shared. */
+// Optional: paste a direct public MP4 URL between these quotes after hosting your video.
+const ABOUT_VIDEO_URL = "assets/backgrounds/intel-chip-download.mp4";
+const PUBLIC_EMAIL = "srikar.gorantla@gmail.com";
+const RESUME_PDF_URL = "resume.pdf";
+const PROJECT_IMAGE_CREDITS = {"motor": "", "thermal": "", "vehicle": "", "nvh": "Vehicle acoustics simulation preview; identifying information removed.", "design": "", "molding": "Illustrative image"};
+const PROJECTS = [["motor", ["electrification", "simulation"], "Electrification · Multiphysics", "Axial-Flux Permanent Magnet Synchronous Motor Digital Twin", "Development of a physics-based digital twin integrating electrical, mechanical, thermal and control models to evaluate electric motor performance.", "MATLAB · Simulink · Simscape · FOC", "Developed coupled motor models and explored their operating behavior, including interactions between current control, torque production, losses and temperature.", "Model-based development; governing equations, control integration and operating-point analysis.", "Simulation-based investigation; physical validation remains distinct from model verification."], ["thermal", ["simulation", "electrification"], "Thermal Engineering · Simulation", "Electric Motor Thermal Modeling", "Development of a lumped-parameter thermal network to investigate heat generation, temperature distribution and cooling behavior in axial-flux motors.", "Heat Transfer · LPTN · CAD · Simscape", "Constructed a thermal network, interpreted motor geometry and investigated conductive and convective heat transfer paths.", "Thermal resistance and capacitance modeling, geometry interpretation and sensitivity analysis.", "A structured model for investigating temperature response and cooling behavior."], ["vehicle", ["electrification", "simulation"], "Electrification · Data Analysis", "Vehicle Dynamics & Electric Powertrain Assessment", "Analysis of experimental vehicle telemetry to evaluate drivetrain behavior, acceleration characteristics, torque-speed requirements and electric motor sizing.", "MATLAB · Vehicle Dynamics · Telemetry", "Processed experimental data to assess vehicle behavior and support powertrain engineering decisions.", "Data cleaning, operating-condition characterization, longitudinal dynamics and performance requirement analysis.", "Data-driven understanding of vehicle performance requirements."], ["nvh", ["simulation"], "NVH · Virtual Simulation", "Sound System Modeling, Simulation and Integration in the ASL DE Ecosystem Simulator", "Development of telemetry-driven vehicle sound simulation workflows to reproduce powertrain acoustics and transient operating behavior within virtual environments.", "VI-grade · NVHSim · SimSound · Unreal Engine", "Supported vehicle sound simulation, operating-data analysis and integration of acoustic models with virtual driving environments.", "Telemetry interpretation, sound synthesis and simulation synchronization.", "Experience linking recorded vehicle behavior to interactive simulation."], ["design", ["mechanical"], "Mechanical Design · Product Development", "Electromechanical Component Design", "Design of compact sensor housings, electronic component mounts, enclosures and mechanical packaging solutions in collaboration with electrical engineering teams.", "CAD · GD&T · Additive Manufacturing · DFM", "Developed mechanical packaging concepts, sensor mounts and component housings; collaborated with electrical engineers on design constraints.", "CAD-based iterative design, feasibility assessment and additive prototyping.", "Practical experience designing around component integration and manufacturability."], ["molding", ["mechanical"], "Mechanical Design · Manufacturing", "Injection Molding Process Optimization", "Investigation of tooling thermal performance, manufacturing defects, facility layouts and continuous improvement opportunities in automotive injection molding.", "Lean Manufacturing · 5S · 8D · IATF 16949", "Supported tooling maintenance and descaling, shop-floor layout studies and manufacturing process optimization.", "Process observation, thermal considerations, quality practices and standardized workflows.", "Experience supporting continuous improvement in an automotive production environment."]];
+const ACADEMIC = [{"id": "racing", "badge": "MASTER’S PROJECT · 2023", "title": "Development of a Small-Scale Autonomous Racing Vehicle", "institution": "Lawrence Technological University", "summary": "Converted a 1:10-scale remote-controlled vehicle into an Arduino-based autonomous platform through reverse engineering, electrical signal characterization, sensor integration, mechanical design and hardware integration. Implemented MATLAB-based control algorithms to evaluate acceleration, braking, and steering through iterative experimental testing.", "tools": "MATLAB · Arduino · PWM · CAD · 3D Printing · Vehicle Dynamics · Hardware Integration · Experimental Testing", "contributions": ["Led and collaborated with the project team.", "Developed and adapted MATLAB-based control code for acceleration, braking and steering.", "Designed and 3D-printed five mechanical components, including mounting fixtures and sensor covers, to support hardware integration.", "Supported system integration, troubleshooting and classroom track testing, refining vehicle control behavior and mechanical designs through iterative testing.", "Characterized electrical and PWM signals to understand vehicle control mechanisms and support Arduino-based control hardware integration."], "specs": [["Vehicle", "Redcat Racing Volcano EPX"], ["Scale / drivetrain", "1:10 · 4WD"], ["Motor / battery", "Brushed DC · 7.2 V NiMH"], ["Controller", "Arduino"], ["Sensors", "Five ultrasonic sensors in documented code"], ["Analysis", "MATLAB track geometry and PWM investigation"]], "images": [{"src": "assets/academic-projects/racing-classroom-track.webp", "caption": "Classroom track testing."}, {"src": "assets/academic-projects/racing-control-logic.webp", "caption": "Control logic diagram, reproduced from the academic report."}, {"src": "assets/academic-projects/racing-wiring-diagram.webp", "caption": "Vehicle wiring diagram from the academic report."}], "highlights": [["1:10", "Autonomous vehicle scale"], ["3", "Vehicle control functions tested"], ["5", "3D-printed mechanical components"]]}, {"id": "agriculture", "badge": "BACHELOR’S PROJECT · 2020–2021", "title": "Smart Agriculture Monitoring Using IoT Technologies", "institution": "Malla Reddy College of Engineering & Technology", "summary": "Developed an IoT-based agricultural monitoring system integrating three environmental sensors, Raspberry Pi, and Firebase-based cloud monitoring to support data-driven agricultural practices and sustainable irrigation.", "tools": "Raspberry Pi · Google Firebase · IoT · Environmental Sensors · Cloud Data Management · Automation", "contributions": ["Researched existing agricultural automation technologies.", "Investigated sensor selection and system architecture; integrated three environmental sensors for agricultural monitoring.", "Adapted Google Firebase reference code for cloud-based monitoring and supported hardware procurement.", "Prepared technical documentation and integration plans."], "specs": [["Controller", "Raspberry Pi"], ["Sensors", "DHT11, soil moisture, pH and proximity considered; three environmental sensors integrated"], ["Cloud concept", "Firebase-based monitoring"], ["Water management", "Proposed rainwater harvesting and solar-powered irrigation"], ["Status", "Academic monitoring system with sensor integration and proposed sustainable irrigation features; no quantified accuracy claim."]], "images": [{"element": "agriculture-cover", "caption": "Illustrative image"}], "highlights": [["3", "Integrated environmental sensors"], ["IoT", "Sensor-based monitoring"], ["Firebase", "Cloud-based monitoring"]]}];
+
+const d=document.getElementById('detail-dialog'), body=document.getElementById('dialog-body');
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function add(tag,text,cls){body.append(el(tag,text,cls))}
+function show(badge,title){document.getElementById('dialog-badge').textContent=badge;document.getElementById('dialog-title').textContent=title;body.replaceChildren();d.classList.remove('case-study-dialog','motor-case-study');document.getElementById('project-backlink').hidden=true;d.showModal()}
+document.querySelectorAll('[data-project]').forEach(b=>b.addEventListener('click',()=>{const p=PROJECTS.find(x=>x[0]===b.dataset.project);if(p[0]==='nvh'){showNVH(b,p);return;}if(p[0]==='design'||p[0]==='molding'){showIndustrial(b,p);return;}show(p[2],p[3]);add('p',({nvh:'Worcester Polytechnic Institute · Research under Dr. Bianchi and Dr. Smith',design:'Vir Innovations',molding:'TI Automotive'})[p[0]],'dialog-org');add('p',p[4]);add('h3','My contributions');add('p',p[6]);add('h3','Methodology');add('p',p[7]);add('h3','Outcomes & learnings');add('p',p[8]);add('h3','Tools & technologies');add('p',p[5]);const source=b.closest('article').querySelector('.project-visual');if(source){add('h3','Project visualization');const figure=source.cloneNode(true);figure.style.height='250px';body.append(figure);const credit=el('p','','project-credit');credit.innerHTML=PROJECT_IMAGE_CREDITS[p[0]]||'';body.append(credit)}}));
+document.querySelectorAll('[data-academic]').forEach(b=>b.addEventListener('click',()=>{const p=ACADEMIC.find(x=>x.id===b.dataset.academic);show(p.badge,p.title);add('p',p.institution);add('p',p.summary);add('h3','Technical specifications');const dl=el('dl');p.specs.forEach(([k,v])=>dl.append(el('dt',k),el('dd',v)));body.append(dl);add('h3','My contributions');const ul=el('ul');p.contributions.forEach(t=>ul.append(el('li',t)));body.append(ul);add('h3','Project Highlights');const metrics=el('div','','case-metrics');p.highlights.forEach(([v,k])=>{const item=el('div','','case-metric');item.append(el('strong',v),el('span',k));metrics.append(item)});body.append(metrics);add('h3','Tools & technologies');add('p',p.tools);add('h3','Project images');const gallery=el('div','','gallery');p.images.forEach(v=>{const f=el('figure'),im=el('img');im.src=v.src||document.getElementById(v.element).src;im.alt=v.caption;f.append(im,el('figcaption',v.caption));gallery.append(f)});body.append(gallery)}));
+
+const INDUSTRIAL_CASES = {"design": {"org": "Vir Innovations · Hyderabad, India · October 2021 – July 2022", "intro": "Contributed to mechanical product development, electromechanical integration and prototype development across multidisciplinary projects spanning compact wearable technologies, unmanned ground vehicle platforms and automated agriculture.", "client": "Clients: Titan (Tata Group) · Tata Steel · PH Labs · Public-sector partnered project", "sections": [["Design Scope", "Developed mechanical solutions around electronic hardware, sensors and assembly constraints in collaboration with electrical engineers. Delivered 15+ mechanical designs across these product development applications.", ["Designed and 3D-modeled mechanical components, sensor housings, electronic enclosures, circuit board mounts, mechanical interfaces and mounting fixtures using SolidWorks and Autodesk Fusion 360.", "Contributed to compact internal component layouts and mechanical packaging for smartwatch development in collaboration with Titan (Tata Group).", "Developed sensor housings and mounting fixtures for an automated urban farming system focused on mushroom cultivation."]], ["Design, Analysis & Prototyping", "Supported the transition from design concepts to manufacturable components and prototypes.", ["Evaluated component configurations, material selection, fit, mechanical packaging, assembly constraints and manufacturability; prepared engineering drawings and technical documentation.", "Compared component specifications, compatibility, availability and cost while coordinating with engineering teams, vendors and fabrication suppliers.", "Simultaneously supported four physical prototypes through hands-on assembly, electromechanical hardware integration and troubleshooting; incorporated practical observations from testing and assembly into iterative CAD design improvements.", "Performed design feasibility assessments and structural analyses to support cost estimation and technical reporting."]], ["Results & Contributions", "Introduced additive manufacturing workflows that accelerated prototype iteration and contributed to an approximately 15% reduction in material scrap. Supported the transition from CAD concepts to feasible, manufacturable components.", []]], "tools": "SolidWorks · Autodesk Fusion 360 · CAD · GD&T · DFM/DFA · Mechanical Packaging · Mechatronics · Sensor Integration · IoT Hardware · Additive Manufacturing · Component Sourcing · Prototyping · Rapid Prototyping", "metric": [["15+", "Mechanical designs delivered"], ["4", "Concurrent physical prototypes"], ["~15%", "Material scrap reduction"]]}, "molding": {"org": "TI Automotive · Bellevue, Ohio, USA · April 2025 – July 2025", "intro": "Supported automotive injection molding production, process optimization and tooling thermal performance while applying structured quality and continuous improvement practices.", "client": "Customers: Ford · Cadillac · General Motors (GM) · Toyota", "sections": [["Production & Process Engineering", "Supported operations across six distinct injection molding technologies to maintain consistent part quality and minimize defects.", ["Investigated production defects, monitored process parameters, operating conditions and equipment performance, and supported process optimization to address downtime, production cycle inefficiencies and maintain consistent part quality.", "Investigated thermal performance issues in mold cooling systems, focusing on heat transfer, coolant circulation and their influence on thermal defects and manufacturing quality."]], ["Tooling Thermal Performance", "Worked with industrial descaling equipment to improve cooling-passage condition and support consistent heat-transfer performance.", ["Performed industrial acid-flush and descaling procedures on 20 injection molds to remove deposits from cooling passages and support improved heat-transfer performance through thermal troubleshooting.", "Monitored process solution pH and equipment conditions to support operational consistency, chemical activity, equipment longevity and environmental safety."]], ["Continuous Improvement & Quality", "Supported layout evaluation and standardized shop-floor practices within a manufacturing environment.", ["Evaluated plant CAD layouts and equipment configurations within an 18-press injection molding facility to identify opportunities for improved floor-space utilization, material handling and workflow efficiency.", "Helped establish standardized operational zones for crane usage, tooling storage and chemical IBC totes. Applied Lean manufacturing and 5S principles to standardize tooling storage and shop-floor layouts.", "Applied Lean manufacturing, 5S and structured 8D problem-solving methods to support technical investigations and production improvements; completed IATF 16949 Internal Auditor, Lockout/Tagout and Fall Protection training."]], ["Results & Contributions", "Supported consistent part quality through tooling maintenance, cooling-passage descaling and standardized manufacturing workflows across six molding technologies.", []]], "tools": "Injection Molding · Mold Cooling · Heat Transfer · Industrial Descaling · Process Monitoring · 5S · Lean Manufacturing · 8D · IATF 16949 · CAD Layouts · EHS · Thermal Troubleshooting · Facility Layout Analysis", "metric": [["6", "Injection molding technologies supported"], ["20", "Injection molds descaled"], ["IATF 16949", "Certified Internal Auditor"]]}};
+function showIndustrial(button,project){
+  const info=INDUSTRIAL_CASES[project[0]];
+  show(project[2],project[3]);
+  d.classList.add('case-study-dialog');
+  document.getElementById('project-backlink').hidden=false;
+  add('p',info.org,'dialog-org');
+  add('p',info.intro,'case-intro');
+  add('p',info.client,'industry-client');
+  for(const [title,description,items] of info.sections){
+    const section=el('section','','case-section');
+    section.append(el('h3',title),el('p',description));
+    if(items.length){const ul=el('ul');items.forEach(t=>ul.append(el('li',t)));section.append(ul);}
+    body.append(section);
+  }
+  add('h3','Project Highlights');
+  const metrics=el('div','','case-metrics');
+  info.metric.forEach(([v,k])=>{const item=el('div','','case-metric');item.append(el('strong',v),el('span',k));metrics.append(item)});
+  body.append(metrics);
+  const visual=button.closest('article').querySelector('.project-visual').cloneNode(true);
+  const figure=el('figure','','case-figure');
+  if(project[0]==='molding'){visual.style.height='auto';visual.style.aspectRatio='1100/737';}
+  else{visual.style.height='auto';visual.style.aspectRatio='1.65';}
+  figure.append(visual);if(project[0]==='molding')figure.append(el('figcaption','Illustrative image'));
+  body.append(figure);
+
+  add('h3','Tools & Technologies');add('p',info.tools);
+}
+
+function showNVH(button,project){
+  show(project[2],project[3]);
+  document.getElementById('project-backlink').hidden=false;
+  d.classList.add('case-study-dialog');
+  add('p','Worcester Polytechnic Institute · Worcester, Massachusetts, USA · September 2025 – December 2026','dialog-org');
+  add('p','Research under Dr. Bianchi and Dr. Smith','featured-supervisor');
+  add('p','Contributed to the development of a vehicle sound simulation workflow and a parameterized sound model for an interactive simulation ecosystem.','case-intro');
+  function section(title,description,items=[]){
+    const block=el('section','','case-section');
+    block.append(el('h3',title),el('p',description));
+    if(items.length){const list=el('ul');items.forEach(item=>list.append(el('li',item)));block.append(list)}
+    body.append(block);return block;
+  }
+  function media(block,src,alt,caption,w,h){
+    const figure=el('figure','','case-figure nvh-full-figure');
+    const panel=el('div','','project-visual single contain');
+    panel.style.aspectRatio=w+'/'+h;
+    const image=document.createElement('img');image.src=src;image.alt=alt;image.loading='lazy';image.decoding='async';
+    panel.append(image);figure.append(panel,el('figcaption',caption));block.append(figure);
+  }
+  const research=section('Research','Investigated vehicle acoustics, interactive driving simulation and autonomous vehicle testing procedures. Explored an Unreal Engine-based virtual environment alongside VI-grade NVHSim, SimSound and LiveAMP to understand simulation workflows, acoustic modeling and audio-system integration.');
+  section('Problem Statement','The objective was to transform available vehicle recordings and operating data into a structured, parameterized sound model that could reproduce representative vehicle sound behavior within the simulation ecosystem. The project also explored a multichannel surround-sound setup for immersive acoustic evaluation.');
+  const analysis=section('Design, Analysis & Testing','Contributed to the software and hardware workstreams, with primary responsibility for preparing, organizing and mapping the available data for sound model development.',[
+    'Explored virtual simulation tools and autonomous vehicle test procedures using Unreal Engine and the VI-grade software suite.',
+    'Collected, prepared and organized available acoustic recordings and associated vehicle operating data.',
+    'Mapped vehicle operating parameters to relevant sound data and structured the inputs for a parameterized sound model.',
+    'Participated in discussions on component procurement and the configuration of a multichannel surround-sound system.',
+    'Supported sound simulation and integration activities using the available dataset.'
+  ]);
+  media(analysis,'assets/nvh-research/nvh-sound-graph.webp','Node-based audio processing workflow','Node-based sound modeling and audio-processing workflow.',942,521);
+  media(analysis,'assets/nvh-research/nvh-data-mapping.webp','Illustrative sound model creation workflow from data inputs to parameterized model','Illustrative overview of sound-model data preparation, mapping and organization.',1157,420);
+  const figure=el('figure','','case-figure nvh-case-figure');
+  figure.append(button.closest('article').querySelector('.project-visual').cloneNode(true),el('figcaption','Vehicle acoustics and virtual driving simulation interface. Image intentionally blurred; unpublished research under manuscript preparation.'));
+  analysis.append(figure);
+  const result=section('Final Design & Results','Delivered the simulated Parameterized Sound Model using the available data. The deliverable established a structured foundation for subsequent sound-system integration, refinement and evaluation within the simulator.');
+  const metrics=el('div','','case-metrics nvh-metrics');
+  result.append(el('h3','Project Highlights'));
+  [['4','Simulation and audio tools explored'],['Multichannel','Surround-sound setup support']].forEach(([v,k])=>{const item=el('div','','case-metric');item.append(el('strong',v),el('span',k));metrics.append(item);});result.append(metrics);
+  add('h3','Tools & Technologies');
+  add('p','Unreal Engine · VI-grade NVHSim · SimSound · LiveAMP · Data Preparation & Mapping · Multichannel Surround Sound');
+}
+document.getElementById('powertrain-overview').addEventListener('click',()=>{
+  show('Electrification · Multiphysics','Axial-Flux Permanent Magnet Synchronous Motor Digital Twin');
+  document.getElementById('project-backlink').hidden=false;
+  d.classList.add('case-study-dialog','motor-case-study');
+  add('p','Worcester Polytechnic Institute · Worcester, Massachusetts, USA · September 2025 – December 2026','dialog-org');
+  add('p','Research under Dr. Ghasemi','featured-supervisor');
+  add('p','Completed applied research that developed a physics-based digital twin of the EMRAX 228 and supported electric powertrain performance assessment.','case-intro');
+  function section(heading,paragraph){
+    const block=el('section','','case-section');
+    block.append(el('h3',heading),el('p',paragraph));
+    body.append(block);return block;
+  }
+  function bullets(block,items){const ul=el('ul');items.forEach(item=>ul.append(el('li',item)));block.append(ul)}
+  function visual(block,id,source,caption){
+    if(!source)return;
+    const figure=el('figure','','case-figure');
+    const image=source.cloneNode(true);
+    figure.append(image,el('figcaption',caption));
+    block.append(figure);
+  }
+  const research=section('Research','Reviewed literature and reference material on axial-flux permanent magnet machines, motor control, loss mechanisms and heat transfer. Interpreted motor geometry and analyzed experimental vehicle operating data to establish powertrain performance requirements.');
+  const problem=section('Problem Statement','The objective was to develop a computational model that represented motor behavior across different operating conditions while accounting for the interaction between electromagnetic performance, mechanical dynamics, thermal response and control.');
+  const analysis=section('Design, Analysis & Testing','Developed and connected the mathematical models in MATLAB, Simulink and Simscape, using a structured approach to evaluate the individual subsystems and the integrated motor response.');
+  bullets(analysis,[
+    'Integrated electrical dynamics, mechanical dynamics, thermal modeling and motor control.',
+    'Developed a lumped-parameter thermal network (LPTN) to investigate heat generation, conduction, convection, coolant heat transfer and transient temperature response; incorporated motor power-loss mechanisms.',
+    'Implemented field-oriented, PI-based motor control and numerical troubleshooting to evaluate electrical dynamics, system response and operating performance.',
+    'Compared simulated speed and torque responses with reference calculations and automated simulations across 100+ operating points to develop torque–power–speed, motor-loss, and efficiency maps.'
+  ]);
+  analysis.append(el('p','Research images intentionally blurred; unpublished research under manuscript preparation.','manuscript-note'));
+  visual(analysis,'motor',document.querySelector('#featured-powertrain .featured-visual .project-visual'),'EMRAX 228 motor CAD preview.');
+  const motorVisual=analysis.querySelector('.project-visual.motor');
+  const schematic=el('figure','','case-figure wheel-characteristics-figure');
+  const schematicPanel=el('div','','project-visual single contain');
+  schematicPanel.style.aspectRatio='2048/845';
+  schematicPanel.append(motorVisual.children[1]);
+  schematic.append(schematicPanel,el('figcaption','Electric motor digital twin: integrated Simulink model architecture.'));
+  analysis.append(schematic);
+  const thermalFigure=el('figure','','case-figure wheel-characteristics-figure');
+  const thermalPanel=el('div','','project-visual single contain');
+  thermalPanel.append(motorVisual.lastElementChild);thermalFigure.append(thermalPanel,el('figcaption','MATLAB-based wheel performance analysis and characteristic curves.'));
+  analysis.append(thermalFigure);
+  motorVisual.className='project-visual single contain';
+  const tractionFigure=el('figure','','case-figure wheel-characteristics-figure');
+  const tractionPanel=el('div','','project-visual single contain');
+  tractionPanel.style.aspectRatio='1654/1371';
+  const tractionImage=el('img');tractionImage.src='assets/motor-digital-twin/wet-dry-tractive-force.webp';tractionImage.alt='Tractive force versus vehicle speed on dry and wet pavement';tractionImage.loading='lazy';tractionImage.decoding='async';
+  tractionPanel.append(tractionImage);
+  tractionFigure.append(tractionPanel,el('figcaption','Tractive force versus vehicle speed for dry and wet pavement conditions.'));
+  analysis.append(tractionFigure);
+  const results=section('Final Design & Results','Delivered an integrated digital twin with a repeatable simulation and performance-analysis workflow. At selected operating points, simulated responses were consistent with analytical reference calculations. The model supported assessment of motor losses, efficiency, and torque–speed behavior.');
+  results.append(el('h3','Project Highlights'));
+  const metrics=el('div','','case-metrics');
+  [['4','Integrated modeling domains'],['100+','Virtually tested operating points'],['Automated','Operating-point sweeps']].forEach(([v,k])=>{const item=el('div','','case-metric');item.append(el('strong',v),el('span',k));metrics.append(item);});results.append(metrics);
+  bullets(results,[
+    'Demonstrated reference speed tracking and torque response in simulation.',
+    'Developed workflows for torque-speed, motor loss and efficiency maps.',
+    'Prepared repeatable model setup, analysis scripts, technical reporting and handover documentation in collaboration with multidisciplinary researchers.'
+  ]);
+  results.append(el('p','Research plots intentionally blurred; unpublished research under manuscript preparation.','manuscript-note'));
+  const gallery=el('div','','case-visuals');results.append(gallery);
+  visual(gallery,'thermal',document.getElementById('thermal-visual').content.querySelector('.project-visual'),'Total motor loss across simulated speed and torque operating points.');
+  gallery.lastElementChild.classList.add('case-loss-map');
+  visual(gallery,'loss-components',document.getElementById('loss-components-visual').content.querySelector('.project-visual'),'Simulated motor loss distribution.');
+  visual(gallery,'vehicle',document.getElementById('vehicle-visual').content.querySelector('.project-visual'),'Illustrative image');
+  add('p','The simulation results demonstrated agreement with analytical reference calculations at selected operating points. Detailed model parameters and proprietary architecture were withheld.','case-note');
+  add('h3','Tools & Technologies');
+  add('p','MATLAB · Simulink · Simscape · PMSM · Physics-Based Modeling · Multiphysics Simulation · PI Control · Field-Oriented Control · CAD · Thermodynamics · LPTN · Heat Transfer · Experimental Data Analysis · Vehicle Dynamics · EV Architecture · Model Verification');
+});
+document.getElementById('dialog-close').addEventListener('click',()=>d.close());
+document.getElementById('project-backlink').addEventListener('click',e=>{e.preventDefault();d.close();document.getElementById('projects').scrollIntoView({behavior:'smooth'});history.replaceState(null,'','#projects');});
+d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}});
+const filters=document.querySelectorAll('[data-filter]');filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('[data-project-card]').forEach(c=>{c.style.display=b.dataset.filter==='all'||c.dataset.categories.split(' ').includes(b.dataset.filter)?'':'none'});}));
+function enableLink(id,url,label){const a=document.getElementById(id);if(!url)return;a.href=url;a.removeAttribute('aria-disabled');a.classList.remove('disabled');a.querySelector('span').textContent=label;if(!url.startsWith('mailto:')){a.target='_blank';a.rel='noopener noreferrer'}}
+enableLink('email-link',PUBLIC_EMAIL?'mailto:'+PUBLIC_EMAIL:'',PUBLIC_EMAIL);
+enableLink('resume-link',RESUME_PDF_URL,'View / Download PDF');
+/* Silent, automatic, continuously looping background. No visible player controls. */
+const aboutVideo=document.getElementById('about-video');
+aboutVideo.defaultMuted=true;
+aboutVideo.muted=true;
+aboutVideo.volume=0;
+aboutVideo.playsInline=true;
+aboutVideo.loop=true;
+aboutVideo.autoplay=true;
+aboutVideo.controls=false;
+if(ABOUT_VIDEO_URL && aboutVideo.getAttribute('src')!==ABOUT_VIDEO_URL){
+  aboutVideo.src=ABOUT_VIDEO_URL;
+  aboutVideo.load();
+}
+function playAboutBackground(){
+  if(document.hidden || !aboutVideo.paused)return;
+  aboutVideo.muted=true;
+  const result=aboutVideo.play();
+  if(result && typeof result.catch==='function')result.catch(()=>{});
+}
+aboutVideo.addEventListener('loadeddata',playAboutBackground);
+aboutVideo.addEventListener('canplay',playAboutBackground);
+window.addEventListener('pageshow',playAboutBackground);
+document.addEventListener('visibilitychange',playAboutBackground);
+// If a browser blocks initial autoplay, retry silently on ordinary page interaction.
+document.addEventListener('pointerdown',playAboutBackground,{passive:true});
+document.addEventListener('keydown',playAboutBackground);
+playAboutBackground();
+
+</script></body></html>
